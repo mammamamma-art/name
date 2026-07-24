@@ -1,0 +1,6 @@
+{
+  "name": "보고서 초안 생성기",
+  "description": "한화에어로스페이스 신입사원용 팀장 보고용 1페이지 보고서 초안 생성 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
